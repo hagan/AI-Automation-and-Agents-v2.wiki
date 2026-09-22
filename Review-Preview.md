@@ -12,6 +12,10 @@ The preview contains selected, approved Module 1 revisions: 242 exact text repla
 - Modules 2–5 retain the source-snapshot instructional content. Internal wiki links point to equivalent pages in this copy.
 - Original material can still contain unresolved issues. This preview is for comparison and review, not a claim that every issue has been resolved.
 
+## Annotated sample
+
+[Module 1 Overview: see the two changed passages](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Module-1-Overview). Underlined passages identify revisions; expandable notes show the original wording and explain each change. This is a separate reviewer-only view. The clean course pages remain unchanged.
+
 ## Compare the pages
 
 Open the Original and Preview links in separate tabs or windows. Original links are pinned to the source snapshot, so the A/B comparison will not change when upstream pages are edited.

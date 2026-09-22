@@ -14,7 +14,7 @@ The preview contains selected, approved Module 1 revisions: 242 exact text repla
 
 ## Annotated sample
 
-[Module 1 Overview: see the two changed passages](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Module-1-Overview). Underlined passages identify revisions; expandable notes show the original wording and explain each change. This is a separate reviewer-only view. The clean course pages remain unchanged.
+[Module 1 Overview: see the two changed passages](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Module-1-Overview). Highlighted passages identify revisions; expandable notes show the original wording and explain each change. This is a separate reviewer-only view. The clean course pages remain unchanged.
 
 ## Compare the pages
 

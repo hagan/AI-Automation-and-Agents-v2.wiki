@@ -1,4 +1,4 @@
-> **Annotated review sample: Module 1 Overview.** This independent review copy is not the official UA-AI2S course. Underlining marks the two revised passages, not individual changed words. Expand each **Original wording / Why changed** note to compare. Unmarked course text is unchanged from the clean revision.
+> **Annotated review sample: Module 1 Overview.** This independent review copy is not the official UA-AI2S course. Highlighting marks the two revised passages, not individual changed words. Expand each **Original wording / Why changed** note to compare. Unmarked course text is unchanged from the clean revision.
 >
 > [Original snapshot](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1%3A-Overview/fcc9835d10d30ab10d4502cc531cc6bd0ff5c47a) · [Clean revision](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1%3A-Overview/69b25bf3a97dfa69b760dc66b64654eeefe51e57) · [All A/B comparisons](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview)
 >
@@ -50,7 +50,7 @@ terms
 2. Classify automation paradigms (no-code, low-code, code-first) by trade-off
 dimensions.
 3. Operate Claude Desktop on a basic agentic task.
-4. <a name="review-change-1"></a><ins>Complete three guided interactions with a large language model (LLM), and record how it responds.</ins> <sup>[Changed 1](#user-content-review-note-1)</sup>
+4. <a name="review-change-1"></a><mark>Complete three guided interactions with a large language model (LLM), and record how it responds.</mark> <sup>[Changed 1](#user-content-review-note-1)</sup>
 
    <a name="review-note-1"></a>
    <details>
@@ -87,7 +87,7 @@ numerically
 
 ## f. Diagnostic Self-survey (~7 min)
 
-<a name="review-change-2"></a><ins>Start with this ungraded survey so you can compare what you know now with what you learn during the course. Answer from your current experience; you do not need to know the course terms yet.</ins> <sup>[Changed 2](#user-content-review-note-2)</sup>
+<a name="review-change-2"></a><mark>Start with this ungraded survey so you can compare what you know now with what you learn during the course. Answer from your current experience; you do not need to know the course terms yet.</mark> <sup>[Changed 2](#user-content-review-note-2)</sup>
 
 <a name="review-note-2"></a>
 <details>

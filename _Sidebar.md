@@ -1,6 +1,6 @@
 [Module 1 review preview: scope and A/B links](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview)
 
-[Annotated sample: Module 1 Overview](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Module-1-Overview)
+[Highlighted Module 1 review views](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview#highlighted-review-views)
 
 **AI Automation and Agents (v2)**
 

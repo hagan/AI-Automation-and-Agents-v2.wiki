@@ -2,7 +2,7 @@
 >
 > [Original snapshot](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1%3A-Overview/fcc9835d10d30ab10d4502cc531cc6bd0ff5c47a) · [Clean revision](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1%3A-Overview/69b25bf3a97dfa69b760dc66b64654eeefe51e57) · [All A/B comparisons](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview)
 >
-> Jump to [Changed 1: learning objective 4](#review-change-1) or [Changed 2: survey introduction](#review-change-2).
+> Jump to [Changed 1: learning objective 4](#user-content-review-change-1) or [Changed 2: survey introduction](#user-content-review-change-2).
 
 ## From Prompts to Pipelines: Thinking Like an Automation Designer
 **Time**: 8 hours
@@ -50,7 +50,7 @@ terms
 2. Classify automation paradigms (no-code, low-code, code-first) by trade-off
 dimensions.
 3. Operate Claude Desktop on a basic agentic task.
-4. <a name="review-change-1"></a><ins>Complete three guided interactions with a large language model (LLM), and record how it responds.</ins> <sup>[Changed 1](#review-note-1)</sup>
+4. <a name="review-change-1"></a><ins>Complete three guided interactions with a large language model (LLM), and record how it responds.</ins> <sup>[Changed 1](#user-content-review-note-1)</sup>
 
    <a name="review-note-1"></a>
    <details>
@@ -87,7 +87,7 @@ numerically
 
 ## f. Diagnostic Self-survey (~7 min)
 
-<a name="review-change-2"></a><ins>Start with this ungraded survey so you can compare what you know now with what you learn during the course. Answer from your current experience; you do not need to know the course terms yet.</ins> <sup>[Changed 2](#review-note-2)</sup>
+<a name="review-change-2"></a><ins>Start with this ungraded survey so you can compare what you know now with what you learn during the course. Answer from your current experience; you do not need to know the course terms yet.</ins> <sup>[Changed 2](#user-content-review-note-2)</sup>
 
 <a name="review-note-2"></a>
 <details>

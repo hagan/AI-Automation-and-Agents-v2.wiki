@@ -1,3 +1,5 @@
+> **Independent review preview:** This copy contains selected, approved Module 1 revisions. It is not the UA-AI2S official course. [Original page at the source snapshot](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1%3A-Overview2/fcc9835d10d30ab10d4502cc531cc6bd0ff5c47a) · [Preview scope and A/B links](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview)
+
 ## From Prompts to Pipelines: Thinking Like an Automation Designer
 **Time**: 8 hours
 

@@ -1,3 +1,5 @@
+> **Independent review preview:** This copy contains selected, approved Module 1 revisions. It is not the UA-AI2S official course. [Original page at the source snapshot](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1%3A-Overview/fcc9835d10d30ab10d4502cc531cc6bd0ff5c47a) · [Preview scope and A/B links](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview)
+
 ## From Prompts to Pipelines: Thinking Like an Automation Designer
 **Time**: 8 hours
 
@@ -44,7 +46,7 @@ terms
 2. Classify automation paradigms (no-code, low-code, code-first) by trade-off
 dimensions.
 3. Operate Claude Desktop on a basic agentic task.
-4. Execute three structured LLM interactions with behavioral observation.
+4. Complete three guided interactions with a large language model (LLM), and record how it responds.
 5. Decompose three real workflows using the Workflow Mapping Template.
 6. Evaluate three workflows using the two-dimensional assessment framework.
 7. Compare automation paradigms across six dimensions.
@@ -64,10 +66,7 @@ numerically
 
 ## f. Diagnostic Self-survey (~7 min)
 
-Before you write a single prompt, run a single tool, or map a single workflow, you need
-accurate mental representations of three constructs that every subsequent module takes
-for granted: the agent loop, the automation paradigm taxonomy, and the difference
-between an AI agent and a chatbot, script, or pipeline.
+Start with this ungraded survey so you can compare what you know now with what you learn during the course. Answer from your current experience; you do not need to know the course terms yet.
 
 Complete the 12-question [Diagnostic Knowledge Survey](https://ua-ai2s.github.io/website-home/aiautomation/html/diagnostic_survey.html) in the LMS before opening any
 readings. This is ungraded and takes approximately 10 minutes. The survey covers: prior

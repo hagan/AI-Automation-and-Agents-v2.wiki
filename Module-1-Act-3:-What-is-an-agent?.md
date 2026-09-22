@@ -1,3 +1,5 @@
+> **Independent review preview:** This copy contains selected, approved Module 1 revisions. It is not the UA-AI2S official course. [Original page at the source snapshot](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1-Act-3%3A-What-is-an-agent%3F/fcc9835d10d30ab10d4502cc531cc6bd0ff5c47a) · [Preview scope and A/B links](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview)
+
 ## What Is an AI Agent?
 
 <p><img src="https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/blob/main/images/Decoding_AI_Agents.png" width=900>
@@ -30,18 +32,15 @@
 ## Section 1: LangChain Conceptual Guide --- What Are Agents?
 ***
 
-**Source:** LangChain Documentation, Conceptual Guide --- "Agents". *https://python.langchain.com/docs/concepts/agents/*
+**Source:** Course summary drawing on LangChain documentation. See the current [Agents documentation](https://docs.langchain.com/oss/python/langchain/agents).
 
 ### 1.1 Overview: From Chains to Agents
 
-In the LangChain framework, the term agent denotes a system in which a large language model (LLM) serves as the cognitive engine that decides, at runtime, which actions to 
-execute and in what sequence. This is a departure from the fixed-pipeline paradigm of chains, where the sequence of operations is determined entirely at design time by the developer. 
-Agents introduce dynamic, LLM-driven control flow: the model inspects the current context, reasons about which tool or sub-routine is most appropriate, executes that tool, observes 
-the result, and iterates until a satisfactory answer or terminal state is reached.
+In the LangChain framework, an LLM-based agent uses the model to select its next action while the system is running. It can choose a tool, use its result, and then decide whether to take another action or finish. The developer still sets the available tools and permissions.
 
-A key conceptual distinction is therefore between a chain (static, developer-specified logic) and an agent (dynamic, model-specified logic). Whereas a chain defines an immediate 
-input-to-output mapping, an agent can interleave reasoning steps with targeted tool invocations, feeding each observation back into the model's context before deciding the next move. 
-This architecture enables the system to tackle multi-hop queries, ambiguous tasks, and open-ended objectives that cannot be addressed by a single forward pass through a static pipeline.
+Here, a simple chain means a predefined sequence of steps, run once from start to finish. For example: retrieve documents -> summarize them -> format the answer. An agent can instead use an intermediate result to decide what to do next, such as retrieving more documents before answering. This difference concerns control flow: how the system determines which step runs next.
+
+Broader workflows can include branches and loops without being agents. This comparison focuses on a simple chain and an LLM-directed agent loop.
 
   ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
  
@@ -53,14 +52,14 @@ This architecture enables the system to tackle multi-hop queries, ambiguous task
 
 ### 1.2 Core Components of a LangChain Agent
 
-LangChain identifies four foundational components that constitute a fully functional agent:
+The following components help explain how an LLM agent works. The information recorded and retained depends on its design.
 
   -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   | Component   |            Role and Significance |
   | :-- | :-- |
-  | **Language Model (LLM)**   |  The LLM is the agent's reasoning engine. It interprets the user's prompt and conversation history, selects appropriate tools from those available, generates intermediate reasoning traces (the "scratchpad"), and formulates final responses. Models with function-calling or tool-use capabilities (e.g., GPT-4o, Claude, Gemini) are typically used in production agents. |
-  | **Tools**                    | Tools extend the agent's reach beyond the LLM's parametric knowledge. Each tool is a callable function with a name, a natural-language description, and a typed signature. Examples include web search APIs, code interpreters, database query interfaces, file readers, and custom business-logic functions. The agent selects tools based on their descriptions, making those descriptions a critical design surface. |
-  | **Reasoning / Scratchpad**   | The scratchpad is the agent's workspace for multi-step deliberation. It records the sequence of Thought → Action → Observation triples that constitute the agent's reasoning trace. This intermediate context allows developers to inspect and debug the model's decision-making process and enables the model to revise its strategy based on tool outputs. |
+  | **Language Model (LLM)**   |  The LLM is the agent's reasoning engine. It interprets the user's prompt and conversation history, selects appropriate tools from those available, may generate intermediate explanations, and formulates final responses. Models with function-calling or tool-use capabilities (e.g., GPT-4o, Claude, Gemini) are typically used in production agents. |
+  | **Tools**                    | Tools let an agent do things beyond generating text from what the model learned during training. A tool is a function the system can run. It has a name, a description of what it does, and a typed signature that specifies its inputs and their data types. Examples include web search APIs, code interpreters, database query interfaces, file readers, and custom business-logic functions. The agent selects tools based on their descriptions, making those descriptions a critical design surface. |
+  | **Reasoning / Scratchpad**   | In the ReAct pattern shown below, the scratchpad records Thought -> Action -> Observation steps: the model's generated reasoning text, its tool calls, and the tools' results. Developers can use this record to inspect tool use and debug failures. It is not a complete account of the model's internal reasoning. |
   | **Memory**                   | Memory subsystems allow agents to maintain context across turns (short-term) or across sessions (long-term). Short-term memory typically involves passing the conversation history as part of the prompt context. Long-term memory may rely on external vector stores or structured databases that the agent can query to retrieve relevant prior experience. |
   
   -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -78,7 +77,7 @@ feedback (Observation) steps. The loop operates as follows:
 >
 > **4. Iteration or Termination:** The model evaluates whether the observation is sufficient to answer the user's query. If not, it generates a new Thought and repeats the cycle. If yes, it produces a final answer.
 
-The ReAct pattern is significant because it makes the agent's reasoning process explicit and inspectable. Unlike chain-of-thought prompting alone (which remains internal to the model), the action-observation interleaving grounds each reasoning step in empirical feedback from the environment, mitigating hallucination and enabling adaptive multi-step problem-solving.
+ReAct combines generated reasoning steps with actions and feedback from tools. Unlike chain-of-thought prompting alone, it can bring external information into the next step. This feedback can help the agent revise its approach, but it does not guarantee a correct answer or a faithful explanation of its internal reasoning.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -91,14 +90,17 @@ The ReAct pattern is significant because it makes the agent's reasoning process 
 
 ### 1.4 Modern Agent Infrastructure: LangGraph
 
-As agent systems scale in complexity, a simple linear ReAct loop becomes insufficient. LangChain addresses this by introducing LangGraph, a graph-based orchestration framework that models agent workflows as directed graphs. Each node in the graph represents an agent, a processing step, or a decision point; edges represent control flow conditioned on the outputs of preceding nodes.
+LangGraph is an orchestration framework: it coordinates the steps in a workflow. It represents the workflow as a directed graph. Nodes represent processing steps, such as a model call or tool call. Edges specify which step runs next and can include conditions.
 
-LangGraph supports conditional branching, parallel execution of agent sub-tasks, and stateful persistence across graph traversal steps. It also integrates natively with the Model Context Protocol (MCP), a standardised interface for connecting agents to external tool providers and data sources. Because of this modularity and production-readiness, LangGraph is now the recommended framework for building enterprise-grade AI agents within the LangChain ecosystem.
+LangGraph supports branching, parallel work and persistence. State is the information the workflow carries between steps, such as messages and tool results. Configured persistence saves this state so a workflow can resume after an interruption.
+
+LangChain's higher-level agent tools already use LangGraph for common model-and-tool loops. Consider using LangGraph directly when you need finer control over steps, state or human-in-the-loop checkpoints. These checkpoints pause the workflow for a person's input.
+
+MCP (Model Context Protocol) provides a standard way to connect AI applications to external tools and data sources. LangChain's MCP integration makes tools from MCP servers available to agents.
 
   -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 > [!NOTE]
-> **LangGraph vs. Simple Agent:** A simple ReAct agent is a single LLM in a loop. A LangGraph agent is a network of nodes (each potentially an LLM, a tool, or another sub-agent) with explicit state,
-> conditional branching, and controllable human-in-the-loop checkpoints. LangGraph is the production-grade evolution of the original LangChain agent abstraction.
+> **LangGraph and the agent loop:** A ReAct-style loop can run within a LangGraph workflow. Using LangGraph directly lets developers define the steps, routing and human-in-the-loop checkpoints. It provides infrastructure for an agent, not a different definition of an agent.
   --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### 1.5 Agents vs. Chains: A Comparative Summary
@@ -109,7 +111,7 @@ LangGraph supports conditional branching, parallel execution of agent sub-tasks,
   | :-- | :-- | :-- |
   |Control flow   |   Developer-specified at design time  |   LLM-determined at run time |
   | Tool selection  |  Fixed (no tool selection needed)  |     Dynamic, based on model reasoning |
-  | Iteration      |   Single forward pass          |          Multi-step loop until goal met |
+  | Iteration      |   One pass through the predefined steps of a simple chain          |          Multi-step loop until goal met |
   | Flexibility    |    High predictability, low flexibility  |  Lower predictability, high flexibility |
   | Best suited for |  Well-defined, structured tasks    |     Open-ended, multi-step tasks |
   
@@ -216,10 +218,13 @@ For the purposes of this survey, the two most important categories of intentiona
 
   --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 > [!IMPORTANT]
->  **📌 Annotation: BDI Architecture:** The information / pro-attitude taxonomy is the theoretical foundation for the BDI (Belief--Desire--Intention) architecture, first formally
-> specified by Rao & Georgeff (1991). BDI remains influential in both academic agent theory and practical systems (PRS, dMARS, JADE, Jason). In LLM agents, beliefs correspond to
-> the model's parametric and retrieved knowledge; desires map onto the user-specified task or system prompt objective; intentions map onto the specific plan or tool-call
-> sequence the agent is currently executing.
+> **📌 Annotation: BDI architecture:** BDI stands for Belief–Desire–Intention (Rao & Georgeff, 1991). Consider a travel-booking agent:
+>
+> - **Belief:** The selected flight has seats available.
+> - **Desire:** Get the traveler to a meeting.
+> - **Intention:** Commit to reserving that flight.
+>
+> This example uses BDI vocabulary to describe an LLM agent's state and plan. It does not establish that the agent implements a formal BDI architecture.
   --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   
 ### 2.6 Theories of Agency: Representing the Rational Agent
@@ -244,10 +249,7 @@ Cohen and Levesque (1990) identified seven properties that must be satisfied by 
 
   --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   > [!IMPORTANT]
-> **📌 Annotation: Intentions and LLM Agent Design:** These seven properties have direct implications for LLM-agent engineering. Property 3 (retry on failure) motivates self-reflection
-> and re-planning loops in agents. Property 2 (non-conflicting intentions) motivates constraint-checking in multi-agent task allocation. Property 7 (no obligation for side effects) informs
-> how agents should handle uncertainty: an agent that books a flight need not intend the environmental impact of the flight as a goal. These properties are also relevant to AI safety:
-> a misaligned agent might violate property 2 by adopting intentions that conflict with human values.
+> **📌 Annotation: Intentions and LLM agent design:** Property 3 suggests checking whether the agent retries or replans after a failure. Property 2 concerns conflicts among the agent's own intentions; consistent intentions are not necessarily safe or aligned with human values. Property 7 distinguishes an intended goal from its expected side effects. An agent may intend to book a flight without intending its environmental impact, but the system's designers still need to consider that impact.
   --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   
 ### 2.7 Autonomy: A Deeper Analysis
@@ -342,7 +344,7 @@ After completing the glossary terms, answer the following synthesis questions in
 
 **Response:** <br> <br> <br>
 
-**Q3:** A colleague proposes building an AI system that is "fully autonomous"---one that never requires human input or oversight. Using the vocabulary from this reading package, construct a critique of this proposal.
+**Q3:** A colleague proposes building an AI system that is "fully autonomous"---one that never requires human input or oversight. Using the vocabulary from this reading package, critique the proposal. Consider what information the agent has, the consequences of a wrong action, and how errors could be corrected.
 
 **Response:** <br> <br> <br>
 

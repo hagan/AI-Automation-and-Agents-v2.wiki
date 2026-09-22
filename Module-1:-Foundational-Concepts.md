@@ -1,3 +1,5 @@
+> **Independent review preview:** This copy contains selected, approved Module 1 revisions. It is not the UA-AI2S official course. [Original page at the source snapshot](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1%3A-Foundational-Concepts/fcc9835d10d30ab10d4502cc531cc6bd0ff5c47a) · [Preview scope and A/B links](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview)
+
 ## From Prompts to Pipelines: Thinking Like an Automation Designer.
 
 <p><img src="https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/blob/main/images/The_New_Frontier.png" width=900>
@@ -14,8 +16,7 @@ workflows for.
 development:**
 
 - AI agents are not chatbots. They perceive their environment, plan actions, use tools,
-and observe outcomes across a structured loop — delegating nothing to chance and
-nothing to the user once set in motion. Understanding this distinction is a non-
+and observe outcomes across a structured loop — working toward a goal without a new instruction at every step, while pausing for human approval where the workflow requires it. Understanding this distinction is a non-
 negotiable prerequisite for all subsequent course modules.
 - The automation landscape is a spectrum, not a binary choice. Three paradigms —
 no-code, low-code, and code-first — address different user profiles, risk tolerances,
@@ -41,11 +42,7 @@ about workflows, and what responsible deployment requires from the first day of 
 ### Chapter 1: Redefining Intelligence — What AI Agents Actually Are
 
 #### i. Chapter 1 Lesson (~14 min)
-Public discourse around AI often confuses four structurally distinct entities: chatbots,
-search engines, rule-based automation scripts, and AI agents. This is not a minor
-terminological imprecision — it leads to fundamental errors in system design, risk assessment,
-and organizational decision-making. Module 1 begins by resolving this confusion with analytical
-precision.
+People often confuse AI agents with chatbots, search engines, and rule-based scripts. That confusion can lead to unrealistic expectations and poor decisions about how to automate a task. This chapter explains the differences so you can choose suitable tools and decide where human oversight is needed.
 
 **THE FOUR-STAGE AGENT LOOP**
 
@@ -56,6 +53,21 @@ continuous human direction. The LangChain Conceptual Guide operationalizes this 
 contemporary practice through a four-stage agent loop:
 
 <p><img src="https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/blob/main/images/Four_Stage_Agent_Loop.png" width=800>
+
+- **Perceive:** Reads the current environment state.
+- **Plan:** Decides what action to take next.
+- **Act:** Executes the chosen action via a tool call.
+- **Observe:** Reads the tool output and updates state.
+
+**Goal:** Check whether an invoice has already been paid.
+
+- **Perceive:** Read the supplied invoice details.
+
+- **Plan:** Decide to look for a matching payment.
+
+- **Act:** Search the payment records using a tool.
+
+- **Observe:** Read the result and use it to choose the next step.
 
 
 **FOUR PROPERTIES THAT DEFINE A TRUE AGENT (Wooldridge & Jennings, 1995)**
@@ -82,22 +94,18 @@ communication protocols — essential for multi-agent systems introduced in Modu
 #### ii. Learning Resources
 
 * [LangChain - What are Agents?](https://docs.langchain.com/oss/python/langchain/agents)
-* Wooldridge, M., & Jennings, N. R. (1995). [Intelligent agents: Theory and practice](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1:-Intelligent-Agents-(book-summary)). The knowledge engineering review, 10(2), 115-152.
+* Wooldridge, M., & Jennings, N. R. (1995). [Intelligent agents: Theory and practice](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1:-Intelligent-Agents-(book-summary)). The knowledge engineering review, 10(2), 115-152.
 * [Video 1: "What are Agents?"](https://www.youtube.com/watch?v=F8NKVhkZZWI) - IBM Technology
 
-[**👁️‍🗨️ Reading Guide Chapter 1 - Redefining Intelligence, what AI agents actually are**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-1--chapter-1-redefining-intelligence--what-ai-agents-actually-are)
+[**👁️‍🗨️ Reading Guide Chapter 1 - Redefining Intelligence, what AI agents actually are**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-1--chapter-1-redefining-intelligence--what-ai-agents-actually-are)
 
-#### iii. [👁️‍🗨️ Chapter 1 Quiz](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-1-quiz--redefining-intelligence-what-ai-agents-actually-are)
+#### iii. [👁️‍🗨️ Chapter 1 Quiz](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-1-quiz--redefining-intelligence-what-ai-agents-actually-are)
 ***
 
 ### Chapter 2: The Automation Ecosystem — Three Paradigms, One Spectrum
 
 #### i. Chapter 2 Lesson (~10 min)
-Automation tools exist on a spectrum defined by two axes: required user technical skill and system
-flexibility. Understanding where each tool class sits on this spectrum — and why — is a core
-professional competency. Choosing the wrong paradigm for an organizational workflow wastes
-engineering resources, introduces data governance risks, or creates a system the team that built it
-cannot maintain.
+Automation tools differ in how much technical skill they require and how much you can customize them. Choosing a tool that does not fit your workflow can waste time and money, put data at risk, or leave your team unable to maintain it.
 
 ### Three Automation Paradigms:
 - No-code
@@ -124,9 +132,9 @@ violation, regardless of how elegant the workflow is.
 * Long, D., & Magerko, B. (2020, April). [What is AI literacy? Competencies and design considerations](https://dl.acm.org/doi/pdf/10.1145/3313831.3376727). In Proceedings of the 2020 CHI conference on human factors in computing systems (pp. 1-16).
 * Ng, D. T. K., Leung, J. K. L., Chu, S. K. W., & Qiao, M. S. (2021). [Conceptualizing AI literacy: An exploratory review](https://www.sciencedirect.com/science/article/pii/S2666920X21000357). Computers and Education: Artificial Intelligence, 2, 100041.
 
-[**👁️‍🗨️ Reading Guide Chapter 2 - Automation Landscape Overview**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-4--chapter-2-the-automation-ecosystem--three-paradigms-one-spectrum)
+[**👁️‍🗨️ Reading Guide Chapter 2 - Automation Landscape Overview**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-4--chapter-2-the-automation-ecosystem--three-paradigms-one-spectrum)
 
-#### iii. [👁️‍🗨️ Chapter 2 Quiz](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-2-quiz--the-automation-ecosystem-three-paradigms-one-spectrum)
+#### iii. [👁️‍🗨️ Chapter 2 Quiz](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-2-quiz--the-automation-ecosystem-three-paradigms-one-spectrum)
 
 ***
 
@@ -136,22 +144,22 @@ violation, regardless of how elegant the workflow is.
 
 Ng, Leung, Chu, and Qiao (2021) conducted an exploratory review of the AI literacy literature and
 synthesized a four-pillar competency model that directly informs the design of this course.
-Long and Magerko (2020) complement this with twenty-one specific AI literacy competencies,
+Long and Magerko (2020) complement this with seventeen specific AI literacy competencies,
 organized into five families. Together, these frameworks articulate what it means to be literate in AI —
 not merely to use AI tools, but to understand, evaluate, and create with them.
 
 <p><img src="https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/blob/main/images/Four_PIllars_AI_Literacy.png" width=800>
 
-Long and Magerko (2020) add an important nuance: AI literacy is not merely technical proficiency with AI tools. It includes the capacity to recognize AI in deployed systems, understand the ethical and social implications of AI decisions, and communicate AI concepts accurately to non-specialist audiences. This breadth is why the course’s five general skills include both technical implementation and communication and evidence-based reasoning — professional AI literacy is a multi-domain competency, not a single technical credential.
+Long and Magerko (2020) describe AI literacy as more than knowing how to operate AI tools. It includes recognizing when a system uses AI and considering the ethical and social effects of its decisions. This course also asks you to explain AI concepts accurately to non-specialists. For example, you should be able to explain a tool’s limitations to a colleague before they rely on it. That is why the course develops technical implementation alongside communication and evidence-based reasoning.
 
 #### ii. Learning Resources
 
 * Long, D., & Magerko, B. (2020, April). [What is AI literacy? Competencies and design considerations](https://dl.acm.org/doi/pdf/10.1145/3313831.3376727). In Proceedings of the 2020 CHI conference on human factors in computing systems (pp. 1-16).
 * Ng, D. T. K., Leung, J. K. L., Chu, S. K. W., & Qiao, M. S. (2021). [Conceptualizing AI literacy: An exploratory review](https://www.sciencedirect.com/science/article/pii/S2666920X21000357). Computers and Education: Artificial Intelligence, 2, 100041.
 
-[**👁️‍🗨️ Reading Guide Chapter 3 - AI Literacy**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-3--chapter-3-ai-literacy-as-a-new-professional-imperative) - Ng et al. (2021): AI Literacy Framework
+[**👁️‍🗨️ Reading Guide Chapter 3 - AI Literacy**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-3--chapter-3-ai-literacy-as-a-new-professional-imperative) - Ng et al. (2021): AI Literacy Framework
 
-#### iii. [👁️‍🗨️ Chapter 3 Quiz](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-3-quiz--ai-literacy-as-a-new-professional-imperative)
+#### iii. [👁️‍🗨️ Chapter 3 Quiz](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-3-quiz--ai-literacy-as-a-new-professional-imperative)
 
 ***
 
@@ -159,17 +167,24 @@ Long and Magerko (2020) add an important nuance: AI literacy is not merely techn
 
 #### i. Chapter 4 Lesson
 
-Jeannette Wing's (2006) foundational essay on computational thinking argues that the ability to decompose problems, recognize patterns, and abstract processes into clear specifications is a fundamental intellectual skill, analogous to reading and arithmetic, rather than one specific to computer scientists. The following **Workflow Decomposition Framework** and **Two-Dimensional Automation Assessment** explains how one can systematically break down any multi-step professional process into its atomic components and assess it's potential for automation. (**👁️‍🗨️ Removed reference to "Skill 1.2", rephrased sentence**)
+Jeannette Wing (2006) argues that computational thinking is a skill for everyone, like reading and arithmetic, not just for computer scientists. It includes breaking problems into smaller parts and identifying the details that matter to a solution. In this chapter, you will use the **Workflow Decomposition Framework** to map a work process. You will then use the **Two-Dimensional Automation Assessment** to consider which steps can follow clear rules and what could happen if they go wrong.
 
 **The Workflow Decomposition Framework**
 
-Every workflow capable of automation can be completely specified by six components: Trigger, Sequential Steps, Tools and Resources, Conditional Branches, Error Handling, and Output.  (**👁️‍🗨️ Introduced components, removed sentence The Workflow Mapping Template...**)
+Use these six components to map a workflow for automation: Trigger, Sequential Steps, Tools and Resources, Conditional Branches, Error Handling, and Output.
 
-<p><img src="https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/blob/main/images/Workflow_Automation_Components.png" width=800>
+| Component | Definition | Why It Matters for Automation |
+|---|---|---|
+| Trigger | The specific event that starts the workflow, such as a received email, a scheduled time, a form submission, or a file upload. | An agent needs a clearly defined trigger. Otherwise, it may start at the wrong time or fail to start when needed. |
+| Sequential Steps | The actions in a workflow, in order. Each step must be atomic (one distinct action) and unambiguous. The Workflow Audit Project requires at least four steps. | An agent needs a clear description of what to do at each step. Ambiguous instructions can lead it to take the wrong action. |
+| Tools and Resources | The systems, files, APIs, and data sources used at each step. The names must be specific: for example, 'Google Sheets API', not 'spreadsheet'. | Specific system and resource names help the designer identify the tools and access an agent needs. A vague label such as "spreadsheet" leaves those requirements unclear. |
+| Conditional Branches | Decision points where the workflow follows different paths depending on whether a condition is met. These branches use if/then logic. | Conditional branches specify which action an agent should take when a condition is met or not met. Missing branches can cause incorrect results without a warning. |
+| Error Handling | The fallback logic that defines what happens when a step fails, returns unexpected output, or times out. | An agent used in day-to-day work needs a defined response to failures. Depending on the problem, it may retry a step or stop and alert a person. |
+| Output | The workflow's final deliverable, with its file format, destination, recipient, and content type specified precisely. | An agent needs a clearly defined output and stopping rules (termination conditions). Without clear stopping rules, it may stop too soon or keep trying when it cannot complete the task. |
 
 **The Two-Dimensional Automation Assessment Framework**
 
-The following automation assessment framework evaluates any workflow across two independent dimensions to produce a justified automation-potential score. (** 👁️‍🗨️ Removed reference to "Skill 1.3"**)
+This framework assesses two independent dimensions of a workflow: how fully its steps can be specified as rules and how serious an error could be.
 
 **Dimension 1 — Rule-Based Specification (1–5 scale)**
 
@@ -188,11 +203,16 @@ If an automated step produces an incorrect output, how severe are the consequenc
 
 **INTERPRETING THE OUTPUT**
 
-The framework produces a two-dimensional profile, not a single score. A workflow can be highly rule-based and highly high-stakes. This combination does not rule out automation, but it mandates human-oversight checkpoints, extensive testing, and explicit approval gates before the agent takes any irreversible action.
+The framework produces two ratings, which the project combines into an automation-potential score. A workflow can be highly rule-based and highly high-stakes. This combination does not rule out automation, but it mandates human-oversight checkpoints, extensive testing, and explicit approval gates before the agent takes any irreversible action.
 
 **Shared vocabulary**
 
-The vocabulary of this assessment — rule-based, high-stakes, reversibility, blast radius — will be used throughout the course.
+These terms will be used throughout the course:
+
+- **Rule-based:** steps follow rules that specify what to do for the expected inputs.
+- **High-stakes:** an error could have serious consequences.
+- **Reversibility:** how easily an action or result can be undone or corrected.
+- **Blast radius:** how far an error's effects could spread, including the people, records, and later steps affected.
 
 #### ii. Learning Resources
 
@@ -200,10 +220,10 @@ The vocabulary of this assessment — rule-based, high-stakes, reversibility, bl
 * Wiggins, G. P., & McTighe, J. (2005). [Understanding by design](https://pdfs.semanticscholar.org/03e8/20730a873e7f44dbb1f64e4f047b9b321460.pdf). Ascd (**👁️‍🗨️ 👁️‍🗨️ 👁️‍🗨️ Remove this source - not related to course**)
 * Wing, J. M. (2006). [Computational thinking](https://dl.acm.org/doi/pdf/10.1145/1118178.1118215). Communications of the ACM, 49(3), 33-35
 
-[**👁️‍🗨️  Reading Guide Chapter 4 - Workflow thinking**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-2--chapter-4-workflow-thinking-as-a-professional-competency) - Wooldridge & Jennings (1995): Intelligent Agents
+[**👁️‍🗨️  Reading Guide Chapter 4 - Workflow thinking**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-2--chapter-4-workflow-thinking-as-a-professional-competency) - Wooldridge & Jennings (1995): Intelligent Agents
 
 
-#### iii. [👁️‍🗨️ Chapter 4 Quiz](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-4-quiz--workflow-thinking-as-a-professional-competency)
+#### iii. [👁️‍🗨️ Chapter 4 Quiz](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-4-quiz--workflow-thinking-as-a-professional-competency)
 
 ***
 
@@ -211,11 +231,11 @@ The vocabulary of this assessment — rule-based, high-stakes, reversibility, bl
 
 #### i. Chapter 5 Lesson
 
-Module 1 introduces responsible deployment not as a separate ethics unit, but as an integral part of the automation assessment framework. The high-stakes dimension of the two-dimensional assessment is itself a risk management instrument. The NIST AI Risk Management Framework (2023) and the AI4People ethical principles (Floridi et al., 2018) provide the formal governance vocabulary the course will use throughout.
+Module 1 treats responsible deployment as part of assessing a workflow for automation, not as a separate ethics topic. The consequence severity dimension asks how serious the harm could be if an automation makes an error. The NIST AI Risk Management Framework (2023) and the AI4People ethical principles (Floridi et al., 2018) provide the governance concepts and ethical principles we will use throughout the course.
 
 **NIST AI RISK MANAGEMENT FRAMEWORK (2023)**
 
-The NIST AI RMF 1.0 identifies four core functions — Govern, Map, Measure, Manage — that organizations should enact across the AI system lifecycle. Module 1 introduces the Map function: identifying the context in which an AI system will operate, the risks it poses, and the stakeholders it affects. The Workflow Audit Project you complete in Module 1 is a foundational Map exercise: you identify three workflows, characterize their risk profiles, and document the consequences of automation errors.
+The NIST AI RMF 1.0 identifies four core functions for managing risk throughout an AI system's lifecycle: Govern, Map, Measure, and Manage. This module introduces Map: understanding where and how an AI system will be used, what risks it could create, and who could be affected. The Workflow Audit Project gives you practice with this work. You identify three workflows, assess their rule-based specification and consequence severity, and document what could happen if automation makes an error.
 
 >[!NOTE] 
 > FOUNDATIONAL PRINCIPLE <br>
@@ -231,22 +251,20 @@ professional practitioners should be able to identify and apply:
 * non-maleficence (AI should not harm people), 
 * autonomy (AI should preserve human agency), 
 * justice (AI's benefits and risks should be equitably distributed), and 
-* explicability (AI decisions should be intelligible to affected parties). 
+* explicability (affected parties should be able to understand AI decisions and identify who is accountable for them).
 
-These principles are not abstract values —
-they translate directly into design decisions about oversight mechanisms, error handling,
-permission scoping, and audit logging for production AI systems.
+These principles guide design decisions for production AI systems. For example, requiring a person to approve an email before an agent sends it is an oversight mechanism that can help catch harmful errors. Other decisions concern error handling, permission scoping (limiting what the system can access or do), and audit logging (recording its actions for later review).
 
 
 
 #### ii. Learning Resources
 
-* AI, N. (2023). [Artificial intelligence risk management framework (AI RMF 1.0)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf?isid=enterprisehub_us&ikw=enterprisehub_us_lead%2Fhow-to-responsibly-use-ai-powered-hr-tools_textlink_https%3A%2F%2Fnvlpubs.nist.gov%2Fnistpubs%2Fai%2FNIST.AI.100-1.pdf). URL: https://nvlpubs. nist. gov/nistpubs/ai/nist. ai, 100-1.
+* Tabassi, E. (2023). [Artificial intelligence risk management framework (AI RMF 1.0)](https://doi.org/10.6028/NIST.AI.100-1) (NIST AI 100-1). National Institute of Standards and Technology.
 * Floridi, L., Cowls, J., Beltrametti, M., Chatila, R., Chazerand, P., Dignum, V., ... & Vayena, E. (2018). [AI4People—An ethical framework for a good AI society: Opportunities, risks, principles, and recommendations](https://link.springer.com/content/pdf/10.1007/s11023-018-9482-5.pdf). Minds and machines, 28(4), 689-707.
 
-[**👁️‍🗨️ Reading Guide Chapter 5 - Responsible AI**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-5--chapter-5-responsible-ai--from-principle-to-practice-starting-now)
+[**👁️‍🗨️ Reading Guide Chapter 5 - Responsible AI**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#reading-guide-5--chapter-5-responsible-ai--from-principle-to-practice-starting-now)
 
-#### iii. [👁️‍🗨️ Chapter 5 Quiz](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-5-quiz--responsible-ai-from-principle-to-practice-starting-now)
+#### iii. [👁️‍🗨️ Chapter 5 Quiz](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1.2-Addendum#chapter-5-quiz--responsible-ai-from-principle-to-practice-starting-now)
 
 ***
 

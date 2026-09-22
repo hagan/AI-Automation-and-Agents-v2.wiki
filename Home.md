@@ -1,3 +1,5 @@
+> **Independent review preview:** This copy contains selected, approved Module 1 revisions. It is not the UA-AI2S official course. [Original page at the source snapshot](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Home/fcc9835d10d30ab10d4502cc531cc6bd0ff5c47a) · [Preview scope and A/B links](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Preview)
+
 ## Welcome to the AI Automation and Agents Course (v2).
 
 <img src="https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/blob/main/images/AI_Automation_Agents.png" width=900>
@@ -38,11 +40,11 @@ Upon successful completion of this course, learners will be able to:
 
 | # | Module | Key Topics | Hours |
 | :--: | :-- | :-- | :--: |
-| 1 | [**From Prompts to Pipelines:**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-1) Thinking Like an Automation Designer | Agent loop; no-code/low-code/code-first spectrum; workflow decomposition; Claude Desktop; key vocabulary | 8 hours |
-| 2 | [**Agent Reasoning Architectures and Tool Integration**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-2:-Overview) | Chain-of-Thought, ReAct, Tree of Thoughts, LATS; tool integration with LangChain; prompt engineering; trace evaluation; architectural trade-offs | 8 hours |
-| 3 | [**Total Recall:**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-3:-Overview) Memory Architectures and Retrieval-Augmented Generation | Parametric vs. non-parametric memory; six-stage RAG pipeline; conversational memory types; retrieval optimization; RAGAS evaluation | 8 hours |
-| 4 | [**Multi-Agent Systems**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-4:-Overview) | Coordination architectures; LangGraph multi-agent implementation; three-role pipeline design; CrewAI vs. LangGraph comparison; coordination failure diagnosis | 8 hours |
-| 5 | [**Responsible Agentic AI:**](https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/wiki/Module-5:-Overview) Production Deployment, Evaluation, and Responsible AI | Technical debt and production infrastructure; multi-dimensional evaluation and CI/CD; observability with LangSmith; OWASP Top 10; EU AI Act, NIST AI RMF, human-in-the-loop | 8 hours |
+| 1 | [**From Prompts to Pipelines:**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-1%3A-Overview) Thinking Like an Automation Designer | Agent loop; no-code/low-code/code-first spectrum; workflow decomposition; Claude Desktop; key vocabulary | 8 hours |
+| 2 | [**Agent Reasoning Architectures and Tool Integration**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-2:-Overview) | Chain-of-Thought, ReAct, Tree of Thoughts, LATS; tool integration with LangChain; prompt engineering; trace evaluation; architectural trade-offs | 8 hours |
+| 3 | [**Total Recall:**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-3:-Overview) Memory Architectures and Retrieval-Augmented Generation | Parametric vs. non-parametric memory; six-stage RAG pipeline; conversational memory types; retrieval optimization; RAGAS evaluation | 8 hours |
+| 4 | [**Multi-Agent Systems**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-4:-Overview) | Coordination architectures; LangGraph multi-agent implementation; three-role pipeline design; CrewAI vs. LangGraph comparison; coordination failure diagnosis | 8 hours |
+| 5 | [**Responsible Agentic AI:**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-5:-Overview) Production Deployment, Evaluation, and Responsible AI | Technical debt and production infrastructure; multi-dimensional evaluation and CI/CD; observability with LangSmith; OWASP Top 10; EU AI Act, NIST AI RMF, human-in-the-loop | 8 hours |
 
 ***
 

@@ -4,7 +4,7 @@ This is an independent review copy of **AI Automation and Agents v2**, maintaine
 
 ## Published scope
 
-One explicitly approved paragraph is published: **M2-CH1-01-T01**, the Chapter 1 lesson opening. The other 148 Chapter 1–2 proposal items remain pending. Earlier overview decisions are separate and are not implemented here. Review and approval of Module 2 are incomplete.
+One explicitly approved paragraph is published: **M2-CH1-01-T01**, the Chapter 1 lesson opening. Other proposal items are not included in this published preview. Consult the [Module 2 Issue index](https://github.com/hagan/AI-Automation-and-Agents-review/issues/22) for current decisions, including approved wording awaiting related changes. Earlier overview decisions are separate and are not implemented here. Review and approval of Module 2 are incomplete.
 
 Only the approved paragraph changes the instructional content. All quiz questions, choices, explanations, answer keys, assignments, images, citations and later lessons remain unchanged. Unreviewed and unresolved issues elsewhere on the page may still be present.
 

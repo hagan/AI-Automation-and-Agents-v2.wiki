@@ -9,7 +9,7 @@ The preview contains selected, approved Module 1 revisions: 242 exact text repla
 - Only wording approved during review and cleared for this preview is included. Changes still awaiting a source, terminology, rubric, legal or institutional check are not included.
 - Existing quiz answer keys are preserved. This is not a full assessment or technical validation of the course.
 - Separate HTML quizzes, downloads and image files are not revised here. They still link to their original locations. The approved workflow-components table is presented as selectable text instead of its original image.
-- Modules 2–5 retain the source-snapshot instructional content. Internal wiki links point to equivalent pages in this copy.
+- Module 2 now has a separate, incremental [approved preview](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Module-2-Preview). Modules 3–5 retain the source-snapshot instructional content. Internal wiki links point to equivalent pages in this copy.
 - Original material can still contain unresolved issues. This preview is for comparison and review, not a claim that every issue has been resolved.
 
 ## Highlighted review views

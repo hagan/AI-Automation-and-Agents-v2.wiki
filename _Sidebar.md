@@ -25,6 +25,8 @@
 ------------------------------------------------------------------------------
 **MODULE 2**
 
+[Module 2 review preview: scope and A/B links](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Review-Module-2-Preview)
+
 * [**2.1 Module Overview**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-2:-Overview)
 * [**2.2 Foundational Concepts**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-2:-Foundational-Concepts) / <br> [**2.2 Addendum - NEW**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-2.2-Addendum) /
 <br> [**2.2 Addendum - OLD**](https://github.com/hagan/AI-Automation-and-Agents-v2/wiki/Module-2.2-Addendum-%E2%80%90-OLD)

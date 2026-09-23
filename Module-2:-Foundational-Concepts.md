@@ -18,11 +18,7 @@ These frameworks address:
 
 ### i. Chapter 1 Lesson (~18 min)
 
-The four reasoning paradigms in Module 2 represent a developmental arc in the field: each
-addresses specific limitations exposed by its predecessor. Understanding this arc - not merely
-the techniques themselves - is the key to knowing when each paradigm is appropriate. The
-progression from CoT to LATS is a progression from linear to branching, from reactive to
-deliberate, and from low-cost to high-cost reasoning.
+The four reasoning paradigms address different needs. Chain-of-Thought produces intermediate reasoning steps. ReAct combines reasoning with actions and their results. Tree of Thoughts explores alternative reasoning paths, while LATS combines tree search with actions and feedback. Compare these features with the task’s needs; the more complex approach is not always the better fit.
 
 **Paradigm 1: Chain-of-Thought Prompting (Wei et al., 2022)**
 

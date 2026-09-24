@@ -1,4 +1,4 @@
-> **Annotated review: Module 2 Foundational Concepts.** This independent review copy is not the official UA-AI2S course. Highlighting marks revised visible wording. Expand **Original wording / Why changed** to compare. There is 1 numbered change on this page; all other instructional text remains unchanged.
+> **Annotated review: Module 2 Foundational Concepts.** This independent review copy is not the official UA-AI2S course. Highlighting marks revised visible wording. Expand **Original wording / Why changed** to compare. There are 2 numbered changes on this page; all other instructional text remains unchanged.
 >
 > For editorial review, not taking quizzes: annotations can draw attention to answer wording. Use the clean revision for uninterrupted reading.
 >
@@ -101,8 +101,19 @@ LATS represents the frontier of what is possible when cost and latency constrain
 
 **The Four-Paradigm Comparative Framework**
 
-The following table enables side-by-side evaluation across the five dimensions that determine
-architectural selection in professional practice:
+<a name="review-change-2"></a><mark>The following table compares seven dimensions to help you choose an agent architecture:</mark> <sup><a href="#user-content-review-note-2">Changed 2</a></sup>
+
+<a name="review-note-2"></a>
+<details>
+<summary>Changed 2: Original wording / Why changed</summary>
+<p><strong>Original wording</strong></p>
+<blockquote><p>The following table enables side-by-side evaluation across the five dimensions that determine
+architectural selection in professional practice:</p></blockquote>
+<p><strong>Why changed</strong></p>
+<p>Corrects five to seven to match the image's seven body-row dimensions, and simplifies the introduction while preserving the architecture-selection purpose. This does not change the image, separate reading-guide assignment or quiz.</p>
+<p><strong>Review reference:</strong> <code>M2-CH1-08-T01</code></p>
+<p><a href="#user-content-review-change-2">Back to changed passage</a></p>
+</details>
 
 <p><img src="https://github.com/UA-AI2S/AI-Automation-and-Agents-v2/blob/main/images/Four-Paradigm-Comparative-Framework.png" width=800>
 
